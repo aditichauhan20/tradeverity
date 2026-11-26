@@ -3,9 +3,7 @@
     {
       "src": "frontend/package.json",
       "use": "@vercel/static-build",
-      "config": {
-        "distDir": "frontend/dist"
-      }
+      "config": { "distDir": "frontend/dist" }
     },
     {
       "src": "backend/Dockerfile",
@@ -13,13 +11,7 @@
     }
   ],
   "routes": [
-    {
-      "src": "/api/(.*)",
-      "dest": "backend/Dockerfile"
-    },
-    {
-      "src": "/(.*)",
-      "dest": "frontend/package.json"
-    }
+    { "src": "/api/(.*)", "dest": "backend/Dockerfile" },
+    { "src": "/(.*)",    "dest": "frontend/package.json" }
   ]
 }
