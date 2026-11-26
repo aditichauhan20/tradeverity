@@ -38,3 +38,5 @@ h2.db
 tradeverity.mv.db
 tradeverity.trace.db
 origin_repo/
+.vercel
+.env*
